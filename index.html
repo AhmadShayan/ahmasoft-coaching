@@ -43,8 +43,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
     <!-- Entity graph.
-         The Person @id "https://ahmadshayan.com/#ahmad-shayan" is the canonical
-         identifier used on ahmadshayan.com and ahmasoft.com too. All three
+         The Person @id "https://ahmasoft.com/about#ahmad-shayan" is the canonical
+         identifier used on ahmasoft.com, Harbova and Wakedesk too. All
          properties must reference this exact string, or search engines resolve
          several weakly-linked people instead of one well-attested entity, which
          is what kept Ahmad off page one for his own name. Do not re-point it. -->
@@ -54,9 +54,9 @@
       "@graph": [
         {
           "@type": "Person",
-          "@id": "https://ahmadshayan.com/#ahmad-shayan",
+          "@id": "https://ahmasoft.com/about#ahmad-shayan",
           "name": "Ahmad Shayan",
-          "url": "https://ahmadshayan.com/about",
+          "url": "https://ahmasoft.com/about",
           "jobTitle": "Founder & CEO",
           "description": "Ahmad Shayan is the Founder and CEO of Ahmasoft, an AI software company based in Lahore, Pakistan. He builds production AI systems for companies and coaches non-technical leaders to build their own with Claude Code.",
           "image": "https://coach.ahmasoft.com/assets/ahmad-shayan.jpg",
@@ -72,8 +72,7 @@
             "https://www.linkedin.com/in/ehmadshayan/",
             "https://github.com/AhmadShayan",
             "https://www.upwork.com/freelancers/ahmadshayanofficial",
-            "https://www.instagram.com/the.ahmadshayan/",
-            "https://ahmadshayan.com/"
+            "https://www.instagram.com/the.ahmadshayan/"
           ]
         },
         {
@@ -82,7 +81,7 @@
           "name": "Ahmasoft",
           "url": "https://ahmasoft.com",
           "foundingDate": "2025-02",
-          "founder": { "@id": "https://ahmadshayan.com/#ahmad-shayan" },
+          "founder": { "@id": "https://ahmasoft.com/about#ahmad-shayan" },
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Lahore",
@@ -95,7 +94,7 @@
           "url": "https://coach.ahmasoft.com",
           "name": "Ahmasoft Coaching",
           "inLanguage": "en-US",
-          "publisher": { "@id": "https://ahmadshayan.com/#ahmad-shayan" }
+          "publisher": { "@id": "https://ahmasoft.com/about#ahmad-shayan" }
         },
         {
           "@type": "Service",
@@ -103,7 +102,7 @@
           "name": "Claude Code Builder Sprint",
           "serviceType": "1-on-1 AI software coaching",
           "description": "Private 1-on-1 coaching that takes a non-technical operator from zero to a deployed AI tool, usually in one or two live sessions.",
-          "provider": { "@id": "https://ahmadshayan.com/#ahmad-shayan" },
+          "provider": { "@id": "https://ahmasoft.com/about#ahmad-shayan" },
           "areaServed": "Worldwide",
           "offers": {
             "@type": "Offer",

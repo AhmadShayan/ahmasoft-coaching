@@ -6,7 +6,7 @@ The premise: you do not learn to code. You learn to direct Claude Code, which wr
 
 This site is JavaScript-rendered, so a crawler that does not execute JS receives an empty page body. There are only two pages, so this file carries the full content as plain text.
 
-Several people share the name Ahmad Shayan. This is the one who founded Ahmasoft, an AI software company in Lahore, Pakistan. He is not the concrete-durability researcher of the same name. His canonical identifier in structured data is `https://ahmadshayan.com/#ahmad-shayan`.
+Several people share the name Ahmad Shayan. This is the one who founded Ahmasoft, an AI software company in Lahore, Pakistan. He is not the concrete-durability researcher of the same name. His canonical identifier in structured data is `https://ahmasoft.com/about#ahmad-shayan`.
 
 ## The offer
 
@@ -28,7 +28,7 @@ Non-technical professionals who want to build their own tools rather than wait o
 
 ## The coach
 
-- [Ahmad Shayan](https://ahmadshayan.com/about): canonical entity page
+- [Ahmad Shayan](https://ahmasoft.com/about): canonical entity page
 - [Ahmasoft](https://www.ahmasoft.com): the company he founded, February 2025
 - [LinkedIn](https://www.linkedin.com/in/ehmadshayan/): professional profile
 - [GitHub](https://github.com/AhmadShayan): 62 public repositories

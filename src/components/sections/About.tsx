@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Linkedin } from "lucide-react";
+import { Linkedin } from "lucide-react";
 
 export default function About() {
   return (
@@ -37,15 +37,6 @@ export default function About() {
               Since 2024 I have worked with 13 operators across NVIDIA, Salesforce, Adobe, and more, helping them ship their first AI tools without hiring engineers.
             </p>
             <div className="flex flex-wrap gap-3.5 mt-1">
-              <a
-                href="https://ahmadshayan.com"
-                target="_blank"
-                rel="noopener"
-                className="inline-flex items-center gap-2 text-blue font-semibold text-[15px] border-b border-transparent hover:border-blue hover:translate-x-[3px] transition-all duration-200"
-              >
-                ahmadshayan.com
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
               <a
                 href="https://www.linkedin.com/in/ehmadshayan"
                 target="_blank"
